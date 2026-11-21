@@ -1,0 +1,43 @@
+# HereNook plugin
+
+Set up and look after [HereNook](https://herenook.com) Nooks from a chat, without a browser. A Nook is a business's own little web app, made of blocks called Nooklets: bookings, a guided chat, a menu, reviews, a social feed and more.
+
+Tell Claude about a business. It interviews you, researches the business on the web, shows you what it found (what's confirmed, what's new, what contradicts), and builds the Nook once you agree the plan. It previews the page in the chat, publishes only when you say yes, and can hand the Nook to its owner with an email-locked link.
+
+Full documentation: [herenook.com/ai](https://herenook.com/ai)
+
+## What's inside
+
+- **One connection to HereNook** (`https://mcp.herenook.com/mcp`). You sign in with your HereNook account and choose what Claude may do: read your Nooks, change drafts, and publish. Publishing is a separate permission you can leave off.
+- **Three skills:** `set-up-a-nook` (interview, research, plan, build, preview, hand over), `change-a-nook` (everyday changes such as hours, prices, a holiday notice) and `check-a-nook` (compare a live Nook with the business's current web presence and list what's out of date).
+- **Four commands:** `/herenook:new`, `/herenook:change`, `/herenook:check` and `/herenook:handover`.
+
+Building with Claude is part of HereNook's paid plans. Free accounts can connect but can't build. Plans are at [herenook.com/plans](https://herenook.com/plans).
+
+## Install
+
+**Claude app:** find HereNook in Claude's directory and add it. Then open **Connectors**, choose **HereNook** and connect: HereNook's sign-in page opens, you sign in and click Allow. Start a chat and say what you want in plain words, for example: "Set up a Nook for Sunrise Bakery in Abbotsford."
+
+**Claude Code:** install the plugin from the directory, then type `/mcp`, choose **herenook** and sign in. To add only the connection: `claude mcp add --transport http herenook https://mcp.herenook.com/mcp`.
+
+## Try asking
+
+- "Set up a Nook for Willow Bend Pottery in Mission, BC. They sell hand-thrown mugs and run weekend classes."
+- "On my Nook, we're closed on December 25 and 26, and open 10 to 4 on the 24th."
+- "Check my Nook against my Google listing and tell me what's out of date."
+
+## Turn it off
+
+In the HereNook Studio, open **Settings**, then **AI apps**, and turn off the app. Its access ends straight away.
+
+## Files
+
+| File | For |
+|---|---|
+| `.claude-plugin/plugin.json`, `.mcp.json` | Claude's plugin format |
+| `plugin.json`, `mcp.json` | OpenAI's plugin format |
+| `skills/` | The skills, used by both |
+| `commands/` | Claude Code slash commands |
+| `skills/set-up-a-nook/references/nooklets.md` | The Nooklets and their fields, made from HereNook's own list |
+
+Support: support@herenook.com · Privacy: https://herenook.com/privacy · Terms: https://herenook.com/terms

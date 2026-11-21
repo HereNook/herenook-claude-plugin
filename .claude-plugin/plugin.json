@@ -1,0 +1,22 @@
+{
+  "name": "herenook",
+  "displayName": "HereNook",
+  "version": "1.9.0",
+  "description": "Set up and look after HereNook Nooks from a chat: Claude interviews you, researches the business, checks what it found with you, then builds, previews, publishes and hands the Nook to its owner. No browser needed.",
+  "author": {
+    "name": "HereNook",
+    "email": "support@herenook.com",
+    "url": "https://herenook.com"
+  },
+  "homepage": "https://herenook.com/ai",
+  "license": "MIT",
+  "keywords": [
+    "herenook",
+    "nook",
+    "website",
+    "web presence",
+    "local business"
+  ],
+  "privacyPolicyUrl": "https://herenook.com/privacy",
+  "repository": "https://github.com/RonzGore/herenook-claude-plugin"
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "herenook",
+  "version": "1.9.0",
+  "description": "Set up and look after HereNook Nooks from a chat: the assistant interviews you, researches the business, checks what it found with you, then builds, previews, publishes and hands the Nook to its owner.",
+  "author": {
+    "name": "HereNook",
+    "email": "support@herenook.com",
+    "url": "https://herenook.com"
+  },
+  "homepage": "https://herenook.com",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "HereNook",
+        "shortDescription": "Set up a business's Nook from a chat",
+        "category": "Productivity",
+        "websiteURL": "https://herenook.com",
+        "privacyPolicyURL": "https://herenook.com/privacy",
+        "termsOfServiceURL": "https://herenook.com/terms",
+        "supportURL": "https://herenook.com/contact",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  },
+  "repository": "https://github.com/RonzGore/herenook-claude-plugin",
+  "license": "MIT"
+}
