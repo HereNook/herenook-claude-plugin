@@ -22,9 +22,9 @@ Tool results are short. Keep them that way:
 
 ## 1. Check the account
 
-If the HereNook tools aren't available, HereNook isn't signed in yet. Say so in one line and tell them how to connect: in the Claude app, open the connectors menu in the message box (or Customize, Connectors), choose HereNook and connect; in Claude Code, type `/mcp` and choose herenook. HereNook's sign-in page opens: sign in and click Allow. Meanwhile, go on with the interview.
+If the HereNook tools aren't available, HereNook isn't signed in yet. Say so in one line and tell them how to connect: in the Claude app, open the connectors menu in the message box (or Customize, Connectors), choose HereNook and connect; in Claude Code, type `/mcp` and choose herenook; in ChatGPT, add HereNook from Apps in Settings. HereNook's sign-in page opens: sign in and click Allow. Meanwhile, go on with the interview.
 
-Call `get_account`. If `canBuildWithAI` is false, say that building with AI apps is part of HereNook's paid plans and that plans are at herenook.com/plans. Stop there. Never quote prices or push an upgrade.
+Call `get_account`. If `canBuildWithAI` is false, say that building with AI apps is part of HereNook's paid plans and that they can see their plan in the HereNook Studio, under Your plan (on a phone: Settings, then Plan and billing). Stop there. Never quote prices or push an upgrade.
 
 ## 2. Interview the builder
 

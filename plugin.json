@@ -1,24 +1,37 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "herenook",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "description": "Set up and look after HereNook Nooks from a chat: the assistant interviews you, researches the business, checks what it found with you, then builds, previews, publishes and hands the Nook to its owner.",
   "author": {
     "name": "HereNook",
     "email": "support@herenook.com",
     "url": "https://herenook.com"
   },
-  "homepage": "https://herenook.com",
+  "homepage": "https://herenook.com/ai",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "HereNook",
-        "shortDescription": "Set up a business's Nook from a chat",
+        "shortDescription": "Build and update Nooks by chat",
+        "longDescription": "A Nook is a business's own little web app: one page made of Nooklets that each do a job, such as taking bookings, answering questions with a guided chat, showing prices or a menu, and sharing reviews. Tell the assistant about a business and it asks a few questions, looks the business up, checks what it found with you and sets up the Nook. Everyday changes take one message: new hours, a holiday closure, a new service, a price. Every change goes to a draft; you see a preview in the chat, and it publishes only when you say so. When the Nook is for someone else, it can send the owner a link that hands it over.",
+        "developerName": "HereNook",
         "category": "Productivity",
-        "websiteURL": "https://herenook.com",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://herenook.com/ai",
+        "supportURL": "https://herenook.com/contact",
         "privacyPolicyURL": "https://herenook.com/privacy",
         "termsOfServiceURL": "https://herenook.com/terms",
-        "supportURL": "https://herenook.com/contact",
+        "defaultPrompt": [
+          "Set up a Nook for my mobile dog grooming business in Langley, BC.",
+          "On my Nook, we're closed December 25 and 26, and open 10 to 4 on the 24th.",
+          "Check my Nook against my Google listing and tell me what's out of date."
+        ],
+        "brandColor": "#2d5039",
+        "brandColorDark": "#9cc9a5",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/icon.png"
       }
