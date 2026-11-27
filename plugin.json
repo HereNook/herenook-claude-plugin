@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "herenook",
-  "version": "1.12.0",
-  "description": "Set up and look after HereNook Nooks from a chat: the assistant interviews you, researches the business, checks what it found with you, then builds, previews, publishes and hands the Nook to its owner.",
+  "version": "1.12.1",
+  "description": "Set up and look after HereNook Nooks from a chat: the assistant interviews you, researches the business, checks what it found with you, then builds, previews and publishes the Nook.",
   "author": {
     "name": "HereNook",
     "email": "support@herenook.com",
@@ -14,7 +14,7 @@
       "interface": {
         "displayName": "HereNook",
         "shortDescription": "Build and update Nooks by chat",
-        "longDescription": "A Nook is a business's own little web app: one page made of Nooklets that each do a job, such as taking bookings, answering questions with a guided chat, showing prices or a menu, and sharing reviews. Tell the assistant about a business and it asks a few questions, looks the business up, checks what it found with you and sets up the Nook. Everyday changes take one message: new hours, a holiday closure, a new service, a price. Every change goes to a draft; you see a preview in the chat, and it publishes only when you say so. When the Nook is for someone else, it can send the owner a link that hands it over.",
+        "longDescription": "A Nook is a business's own little web app: one page made of Nooklets that each do a job, such as taking bookings, answering questions with a guided chat, showing prices or a menu, and sharing reviews. Tell the assistant about a business and it asks a few questions, looks the business up, checks what it found with you and sets up the Nook. Everyday changes take one message: new hours, a holiday closure, a new service, a price. Every change goes to a draft; you see a preview in the chat, and it publishes only when you say so.",
         "developerName": "HereNook",
         "category": "Productivity",
         "capabilities": [

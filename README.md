@@ -2,15 +2,15 @@
 
 Set up and look after [HereNook](https://herenook.com) Nooks from a chat, without a browser. A Nook is a business's own little web app, made of blocks called Nooklets: bookings, a guided chat, a menu, reviews, a social feed and more.
 
-Tell Claude about a business. It interviews you, researches the business on the web, shows you what it found (what's confirmed, what's new, what contradicts), and builds the Nook once you agree the plan. It previews the page in the chat, publishes only when you say yes, and can hand the Nook to its owner with an email-locked link.
+Tell Claude about a business. It interviews you, researches the business on the web, shows you what it found (what's confirmed, what's new, what contradicts), and builds the Nook once you agree the plan. It previews the page in the chat, and publishes only when you say yes.
 
 Full documentation: [herenook.com/ai](https://herenook.com/ai)
 
 ## What's inside
 
 - **One connection to HereNook** (`https://mcp.herenook.com/mcp`). You sign in with your HereNook account and choose what Claude may do: read your Nooks, change drafts, and publish. Publishing is a separate permission you can leave off.
-- **Three skills:** `set-up-a-nook` (interview, research, plan, build, preview, hand over), `change-a-nook` (everyday changes such as hours, prices, a holiday notice) and `check-a-nook` (compare a live Nook with the business's current web presence and list what's out of date).
-- **Four commands:** `/herenook:new`, `/herenook:change`, `/herenook:check` and `/herenook:handover`.
+- **Three skills:** `set-up-a-nook` (interview, research, plan, build, preview, publish), `change-a-nook` (everyday changes such as hours, prices, a holiday notice) and `check-a-nook` (compare a live Nook with the business's current web presence and list what's out of date).
+- **Four commands:** `/herenook:new`, `/herenook:change`, `/herenook:check` and `/herenook:handover`. Handing a Nook to its owner is for the HereNook team only; for anyone else, HereNook says so and nothing is sent.
 
 Building with Claude is part of HereNook's paid plans. Free accounts can connect but can't build.
 

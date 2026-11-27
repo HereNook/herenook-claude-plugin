@@ -1,6 +1,6 @@
 ---
 name: set-up-a-nook
-description: Set up a new HereNook Nook (a business's web home) with the HereNook tools, for your own business or for a client. Interviews the person building, researches the business on the web, checks the findings with them, then builds, previews and hands over. Use when someone wants a Nook, page, site or online presence for a business, or names a business to set up on HereNook.
+description: Set up a new HereNook Nook (a business's web home) with the HereNook tools, for your own business or for a client. Interviews the person building, researches the business on the web, checks the findings with them, then builds, previews and publishes. Use when someone wants a Nook, page, site or online presence for a business, or names a business to set up on HereNook.
 ---
 
 # Set up a Nook
@@ -35,7 +35,7 @@ The builder already knows most of what matters. Ask in short rounds, two or thre
 3. How customers should reach them: phone, email, WhatsApp, a booking link, walk in.
 4. Hours, prices and services, if known.
 5. Where they show up online: website, Instagram, Facebook, LinkedIn, a directory or register, a Google Maps link.
-6. The owner's email, for the handover, if this is for a client.
+6. If the builder is on the HereNook team and this is for a client: the owner's email, for the handover.
 7. Anything the owner especially wants said, or never said.
 
 Must-haves before you build. Ask again for anything still missing after research:
@@ -134,7 +134,9 @@ When the Nook needs a document (house rules, a menu, a price list, a welcome pac
 3. Ask "Shall I publish it?" Publish only after a clear yes, with `publish_nook` and the `expectedRevision` from that preview.
 4. Share the `publicUrl`. Offer a short address with `set_address` (for example `maren-holt`).
 
-## 9. Hand over (when it's for a client)
+## 9. Hand over (HereNook team only)
+
+Only the HereNook team can hand a Nook to its owner. Skip this step for anyone else; if `create_claim_link` answers `plan_required`, say HereNook hands Nooks to their owners itself, and don't retry.
 
 Ask first. Then `create_claim_link` with the owner's email and an `idempotencyKey`. HereNook emails the owner a link that works once, for that email. Tell the builder what the owner will see. The link is shown once, so don't lose it.
 
