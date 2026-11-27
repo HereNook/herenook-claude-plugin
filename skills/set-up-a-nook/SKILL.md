@@ -78,14 +78,14 @@ Pick the Nooklets from [references/business-recipes.md](references/business-reci
 1. `create_nook` with the name and an `idempotencyKey` (for example the business name in lowercase), so a retry never makes two Nooks.
 2. Photos first (step 6): gather and `import_images` enough for the cover, the Gallery and the section photos, then `view_images` and decide which goes where.
 3. **One** `apply_changes` with everything: `about` (descriptor, tagline, introduction, coverImageId, logoImageId), `design`, `page` (opening headline and main button), `socials`, every Nooklet as an `add` with its photos, and `sections` (overline, lead-in, background, photo). Use `newSectionTitle` to group Nooklets; adds with the same heading share a section. Pass an `idempotencyKey`.
-4. Check the outline from `preview_nook` against the bar in the playbook. Fix gaps with one more `apply_changes` before you show the builder.
+4. Check the outline from `preview_nook` against the bar in the playbook, and clear its `tidy` list: each entry names a look problem and the call that fixes it. Fix everything with one more `apply_changes`, then preview again, before you show the builder.
 5. If a change fails, the error names it ("Change 3 (add): …"). Nothing was saved. Fix that change and send the whole call again.
 
 ## 6. Photos
 
 In this order:
 1. The business's own photos, from its own pages: call `find_page_photos` with its website, its Airbnb or booking listing, or an agency or menu page. You see small pictures of what's there; `import_images` the ones you choose (their links are in the answer). Do this before asking anyone for photos.
-2. Photos the builder has on their computer: `request_file_upload` (kind `photo`) shows an upload card in the chat for each one (see Files). Photos on the owner's phone: `request_photo_upload` gives the owner a link to add them from their phone. `list_images` lists the account's library, newest first; it's shared by all this account's Nooks, so look before you use anything from it.
+2. Photos attached in ChatGPT: `add_chat_file` (kind `photo`). Photos the builder has on their computer: `request_file_upload` (kind `photo`) shows an upload card in the chat for each one (see Files). Photos on the owner's phone: `request_photo_upload` gives the owner a link to add them from their phone. `list_images` lists the account's library, newest first; it's shared by all this account's Nooks, so look before you use anything from it.
 3. Before you place photos, look at them: `view_images` shows up to 6 at a time as small pictures. Choose the cover and the Gallery from what they actually show, then place them in one `apply_changes` (`about.coverImageId`, and a `gallery` with `photos`). Never place photos you haven't looked at.
 4. Free stock photos for atmosphere (the town, the season, the kind of work), never as if they were the business's own place, team or products: `search_stock_photos` when Pixabay is connected, otherwise free-licence photos from Pexels or Unsplash by their direct image link. See the playbook.
 
@@ -103,6 +103,8 @@ Every refusal, from a tool or from the upload card, comes with the reason and a 
 When the Nook needs a document (house rules, a menu, a price list, a welcome pack, a brochure), ask first, in one message:
 
 > "Do you have it as a PDF? If so, I'll open an upload card for you to drop it into. If not, tell me what it should say, or send me something to work from (an old guide, a photo of a printed menu, a Word file), and I'll make it and put it on the Nook."
+
+**They attached it in ChatGPT.** `add_chat_file` with the attachment as `file` and the kind; it answers with the `imageId` or `fileId` straight away, with no card. If it can't fetch the attachment, fall back to the upload card below.
 
 **They have the file.**
 1. Check the size if you can see it: documents up to 10 MB, photos up to 5 MB. If it's bigger, make a smaller copy with exactly the same content (shrink only the photos inside it) and give it to them.

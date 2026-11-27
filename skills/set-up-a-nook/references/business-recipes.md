@@ -11,7 +11,7 @@ Starting points, not rules. Put what the visitor came for first, then how to act
 ## Recipes
 
 **Bakery, café, food truck, farm stand**
-`menu` (or `products` for packaged goods), `hours`, `area` (mode `shop`), `gallery`, `contact`. Add `announcement` for seasonal specials or closures, `link` for online ordering.
+`menu` (or `products` for packaged goods), `hours`, `area` (mode `shop`), `gallery`, `contact`. Add `announcement` for seasonal specials, closures or an event (its own `actionUrl` button for a form or tickets, plus `time` and `place`), `link` for online ordering.
 
 **Restaurant**
 `menu`, `hours`, `booking` (their reservation page) or `contact`, `area`, `gallery`, `info` (FAQ: parking, groups, allergies).
@@ -39,6 +39,9 @@ Starting points, not rules. Put what the visitor came for first, then how to act
 
 **Professional services: accountant, lawyer, consultant**
 `services`, `info` (steps), `booking` for a first call, `documents` (short guides), `contact`, `enquiry`.
+
+**Club, community group, event, non-profit**
+`announcement` for the next event (its own `actionUrl` button, `time` and `place`), `signup`, `info` (people) for the committee, `gallery`, `contact`. Thank sponsors with an `info` List in `format` `sponsors`: `grades` like Platinum and Gold (each with a `look` of poster, logo or name, and a `size`), and each sponsor's `grade`, picture and website.
 
 ## Section headings
 
