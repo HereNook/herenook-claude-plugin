@@ -9,10 +9,11 @@ Before you preview, check every point:
 - [ ] A **cover photo** (`about.coverImageId`), wide, showing the place, the work or the product. Never a logo as the cover.
 - [ ] An **opening headline and main button** (`page.openingHeadline`, `page.openingActionId`, `page.openingActionLabel`) pointing at the one thing visitors should do: book, order, call, visit.
 - [ ] **Photos in at least half the sections**: a Gallery with 6 to 9 photos, section photos (`sections[].imageId`), Link cards with `imageAssetId` and `photoStyle: "banner"`, Services or Products entries with `imageAssetId`.
-- [ ] **Each section dressed**: a short `overline` in capitals ("THE SUITE", "WHAT WE BAKE"), a one or two sentence `leadIn`, and backgrounds that alternate (`soft` on every second section, `contrast` at most once, for the main call to action).
+- [ ] **Each section dressed**: a short `overline` in capitals ("THE SUITE", "WHAT WE BAKE"), a one or two sentence `leadIn`, and backgrounds that alternate (`soft` on every second section, `contrast` at most once, for the main call to action). On a dark page, skip `soft`: see [looks.md](looks.md).
 - [ ] **No wall of FAQs.** At most one List in `faq` format with 3 to 6 questions. Turn the rest into Services, Hours, Location or a Gallery caption, where the visitor expects them.
 - [ ] **Spacious layout** for anything where photos sell: hospitality, food, beauty, trades with visible work, real estate, makers, florists. Compact for quick-action businesses: a clinic, a takeaway, a single service.
 - [ ] Section navigation on (`page.showSectionNavigation: true`) when there are 4 or more sections on a Spacious page.
+- [ ] **A look of its own**, from the business's colours and trade, checked with `view_nook`. See [looks.md](looks.md).
 
 ## How a section is put together
 
@@ -34,7 +35,7 @@ The page arranges cards by itself: cards alike in size share a row, a card with 
 
 ## Look at the page
 
-The outline tells you what is on the page, not how it looks. If you can open a web page and see it, open `studioPreviewUrl` at a phone's width (about 390) and a laptop's (about 1440), and look before the builder does: the first screen, each section's lead, any card that looks empty. If you cannot see pages, say so, clear the Tidy list, and ask the builder to look at the preview with you.
+The outline tells you what is on the page, not how it looks. `view_nook` gives you pictures of the draft at phone and desktop width: look before the builder does, phone first. The first screen, each section's lead, any card that looks empty, any word that is hard to read. Fix, then look again, at most three rounds. If `view_nook` can't take pictures, say so, clear the Tidy list, and ask the builder to look at the preview on their phone.
 
 ## Photos, in this order
 
@@ -63,4 +64,4 @@ Cover: finished work. Opening button: get a quote. Sections: WHAT WE DO (Service
 
 ## One call does it
 
-Put the whole look in the same `apply_changes` as the content: `design` (layout, palette, type), `page` (headline and main button; use `"added:N"` for a Nooklet you're adding in that call), the Nooklets, then `sections` (match them by their titles). Then `preview_nook`: check the bar above against its outline, clear its `tidy` list, and look at the page if you can, all before you show the builder.
+Put the content in one `apply_changes`: `design` (layout), `page` (headline and main button; use `"added:N"` for a Nooklet you're adding in that call), the Nooklets, then `sections` (match them by their titles). Then `preview_nook`: check the bar above against its outline and clear its `tidy` list. Then give it its look with one `set_design` ([looks.md](looks.md)) and look at it with `view_nook`, all before you show the builder.

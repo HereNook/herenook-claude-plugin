@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "herenook",
-  "version": "1.12.1",
+  "version": "1.16.2",
   "description": "Set up and look after HereNook Nooks from a chat: the assistant interviews you, researches the business, checks what it found with you, then builds, previews and publishes the Nook.",
   "author": {
     "name": "HereNook",

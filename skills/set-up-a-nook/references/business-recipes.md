@@ -5,8 +5,7 @@ Starting points, not rules. Put what the visitor came for first, then how to act
 ## Design
 
 - `layout`: `compact` (one tidy column, best on phones) suits almost everyone. `spacious` (magazine-style) suits places with strong photos, such as restaurants, florists and studios.
-- `palette`: `oat` and `clay` are warm (food, home, beauty), `moss` is natural (gardens, wellness, outdoor), `ink` is bold (trades, fitness, professional), `baseline` is neutral.
-- `type`: `warm-serif` (food, craft, hospitality), `character-serif` (boutique, creative), `clean-sans` (trades, professional, fitness).
+- The look (page colour, buttons, cards, bands, corners, typefaces) comes from the business's own colours and its trade, after the content is in: see [looks.md](looks.md). Leave `palette` and `type` as they are; the look's faces and colours take their place.
 
 ## Recipes
 
@@ -21,6 +20,9 @@ Starting points, not rules. Put what the visitor came for first, then how to act
 
 **Trades: plumber, electrician, landscaper, cleaner, painter**
 `services` (priceType "Ask for a quote" unless prices are known), `area` (mode `mobile`, towns in `places`), `info` (FAQ: call-out areas, guarantees, how quotes work), `gallery` of their work, `contact`, `enquiry`.
+
+**Home builder, renovator, contractor**
+`services` (custom homes, renovations, additions; a starting price only with its unit, such as "From $420 a square foot", otherwise "Ask for a quote"), `info` with format `facts` (years building, homes built, the warranty), a wall of finished projects (`info` in format `cards`, one card a project with its photo, where it is, its size and year; or a `gallery` when the photos speak for themselves), `info` with format `steps` ("From first visit to keys"), `guided-chat` to scope a project before the first visit, `booking` for a site visit, `documents` (a cost guide, a planning checklist), `area` (mode `mobile`, the towns they build in), `contact`. Show only projects the business built, with its own photos; if the builder gives you none yet, say the wall is waiting for them and don't fill it with stock.
 
 **Insurance or financial advisor, mortgage broker**
 `services` (the kinds of cover or planning, "Ask for a quote"), `info` with format `steps` ("How working together goes"), `guided-chat` with starter `advisor` (it ends in a tailored suggestion and sends the answers to the Inbox), `booking` for a first call, `area` (mode `mobile`), `contact`. Licence and designations only when confirmed. No promised returns or "best rates".
