@@ -8,7 +8,7 @@ The look settings choose colours, typefaces, corners and card edges. They cannot
 
 A page that only has new colours, a new typeface and a rearranged opening has not reached the bar. Hold your picture beside the settings-only picture: if the same skeleton shows through, keep going.
 
-Every new Nook gets a look sheet, unless the builder asks to keep it simple or the Nook has a custom design (its outline shows one; a custom design draws the page itself and ignores the sheet).
+Every Nook with a design of its own gets a look sheet, unless it has a custom design from HereNook (its outline shows one; a custom design draws the page itself and ignores the sheet).
 
 ## What gives a Nook away
 

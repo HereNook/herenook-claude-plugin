@@ -39,7 +39,7 @@ The outline tells you what is on the page, not how it looks. `view_nook` gives y
 
 ## Photos, in this order
 
-1. **The business's own photos.** `find_page_photos` on their website, booking or listing pages (Airbnb, a menu site, an agency profile), then `import_images` the ones you choose. Plus anything the owner uploads.
+1. **The business's own photos.** `find_page_photos` on their own website, booking page or menu page, then `import_images` the ones you choose. Plus anything the owner uploads.
 2. **The owner's phone**, through `request_photo_upload`, when you have too few.
 3. **Free stock photos for atmosphere only**: the town, the season, the ingredients, the kind of work. Use `search_stock_photos` when Pixabay is connected. Otherwise search the web for free-licence photos on Pexels or Unsplash, and import the direct image link (`images.pexels.com/…` or `images.unsplash.com/…`). Never present stock as their place, their team, their products or their customers.
 

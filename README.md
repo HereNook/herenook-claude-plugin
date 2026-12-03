@@ -12,6 +12,16 @@ Full documentation: [herenook.com/ai](https://herenook.com/ai)
 - **Three skills:** `set-up-a-nook` (interview, research, plan, build, preview, publish), `change-a-nook` (everyday changes such as hours, prices, a holiday notice) and `check-a-nook` (compare a live Nook with the business's current web presence and list what's out of date).
 - **Three commands:** `/herenook:new`, `/herenook:change` and `/herenook:check`.
 
+## What the HereNook tools can do on your account
+
+You choose at sign-in whether Claude may read your Nooks, change drafts, and publish. Claude asks before it publishes. With those permissions, the tools can:
+
+- **Publish:** put a Nook or an article live on the web, update a live one, and set or change a Nook's web address. Once the new address is live, the old one stops working, and a name can move from another of your Nooks. Customers who follow the business may get a notification about a new post.
+- **Delete, replace and take down:** take a live Nook off the web, delete Nooklets or sections from a draft, and replace its text, prices, lists and links. No tool deletes a Nook, an article, a photo or your account.
+- **Change something live at once, without publishing:** booking hours, and switching a Nook's own design on or off or removing it.
+- **Send, and change access:** email an owner a link that hands a Nook over to them. Only HereNook's own team has this tool.
+- **Pay:** nothing. No tool can spend, charge or move money. The tools can edit the prices and payment instructions a page shows, such as the e-transfer address on a sign-up.
+
 Building with Claude is part of HereNook's Paid plan. A Free account can't connect. A new account starts with a free month of Paid.
 
 ## Install
@@ -28,9 +38,9 @@ Building with Claude is part of HereNook's Paid plan. A Free account can't conne
 
 ## What it sends, fetches and keeps
 
-- **Sends:** the business details, text and photos you ask for, to HereNook at `https://mcp.herenook.com`, over your own signed-in connection. It sends nothing anywhere else.
-- **Fetches:** Claude uses its own web search and page reading to look up the business and others in its trade. HereNook fetches photos from the public pages and links you choose.
-- **Runs:** nothing on your computer. The plugin is written instructions and one connection, with no scripts or programs.
+- **Sends:** the business details, text, photos and files you ask for, to HereNook at `https://mcp.herenook.com`, over your own signed-in connection. If you've connected Pixabay in HereNook, HereNook sends it your stock photo searches.
+- **Fetches:** Claude uses its own web search and page reading to look up the business and others in its trade. HereNook fetches photos from the public pages and links that you or Claude choose.
+- **Runs:** no scripts or programs of its own. In Claude Code, adding a file from your computer runs one upload command. If the file is too big or the wrong type, Claude may make a smaller or converted copy first.
 - **Keeps:** nothing itself. Your Nooks stay in your HereNook account until you delete them.
 
 ## If something doesn't work

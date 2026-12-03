@@ -11,7 +11,7 @@ The person you talk to is **the builder**. Often it is someone setting up a Nook
 
 ## Keep it light
 
-The HereNook tools cover uploading, editing and checking, and they are quicker than opening HereNook's pages, so use them unless the builder asks for something else. If a tool can't do something, say so and give the Studio link.
+The HereNook tools cover uploading, editing and checking. If a tool can't do something, say so and give the Studio link.
 
 Tool results are short. Keep them that way:
 
@@ -37,14 +37,12 @@ The builder already knows most of what matters. Ask in short rounds, two or thre
 3. How customers should reach them: phone, email, WhatsApp, a booking link, walk in.
 4. Hours, prices and services, if known.
 5. Where they show up online: website, Instagram, Facebook, LinkedIn, a directory or register, a Google Maps link.
-6. If the builder is on the HereNook team and this is for a client: the owner's email, for the handover.
-7. Anything the owner especially wants said, or never said.
-8. The look they have in mind (see below).
+6. Anything the owner especially wants said, or never said.
+7. The look they have in mind (see below).
 
 Must-haves before you build. Ask again for anything still missing after research:
 - the name, what they do and where
 - at least one way to reach them
-- the owner's email when it's for a client
 - at least one photo or logo of their own, or the owner will add photos from the upload link (step 6)
 
 ### Standard, or a design of its own?
@@ -166,8 +164,8 @@ Pick the Nooklets from [references/business-recipes.md](references/business-reci
 ## 6. Photos
 
 In this order:
-1. The business's own photos, from its own pages: call `find_page_photos` with its website, its Airbnb or booking listing, or an agency or menu page. You see small pictures of what's there; `import_images` the ones you choose (their links are in the answer). Do this before asking anyone for photos.
-2. Photos attached in ChatGPT: `add_chat_file` (kind `photo`). Photos the builder has on their computer: `request_file_upload` (kind `photo`) shows an upload card in the chat for each one (see Files). Photos on the owner's phone: `request_photo_upload` gives the owner a link to add them from their phone. `list_images` lists the account's library, newest first; it's shared by all this account's Nooks, so look before you use anything from it.
+1. The business's own photos, from its own pages: call `find_page_photos` with its website, its own booking page, or its menu page. You see small pictures of what's there; `import_images` the ones you choose (their links are in the answer). Do this before asking anyone for photos.
+2. Photos attached to the chat: `add_chat_file` (kind `photo`), if your app has that tool. Photos the builder has on their computer: `request_file_upload` (kind `photo`) shows an upload card in the chat for each one (see Files). Photos on the owner's phone: `request_photo_upload` gives the owner a link to add them from their phone. `list_images` lists the account's library, newest first; it's shared by all this account's Nooks, so look before you use anything from it.
 3. Before you place photos, look at them: `view_images` shows up to 6 at a time as small pictures. Choose the cover and the Gallery from what they actually show, then place them in one `apply_changes` (`about.coverImageId`, and a `gallery` with `photos`). Never place photos you haven't looked at.
 4. Free stock photos for atmosphere (the town, the season, the kind of work), never as if they were the business's own place, team or products: `search_stock_photos` when Pixabay is connected, otherwise free-licence photos from Pexels or Unsplash by their direct image link. Many results on those sites are computer-made pictures: choose real photographs, look at each with `view_images` before you place it, and never let a made-up picture stand for work the business did. See the playbook.
 
@@ -186,7 +184,7 @@ When the Nook needs a document (house rules, a menu, a price list, a welcome pac
 
 > "Do you have it as a PDF? If so, I'll open an upload card for you to drop it into. If not, tell me what it should say, or send me something to work from (an old guide, a photo of a printed menu, a Word file), and I'll make it and put it on the Nook."
 
-**They attached it in ChatGPT.** `add_chat_file` with the attachment as `file` and the kind; it answers with the `imageId` or `fileId` straight away, with no card. If it can't fetch the attachment, fall back to the upload card below.
+**They attached it to the chat, and your app has `add_chat_file`.** Call it with the attachment as `file` and the kind; it answers with the `imageId` or `fileId` straight away, with no card. If it can't fetch the attachment, fall back to the upload card below.
 
 **They have the file.**
 1. Check the size if you can see it: documents up to 10 MB, photos up to 5 MB. If it's bigger, make a smaller copy with exactly the same content (shrink only the photos inside it) and give it to them.
@@ -306,19 +304,11 @@ Every Nook with a design of its own gets one, unless it has a custom design from
 1. `preview_nook`. Where the app shows the preview, the builder sees the page. Otherwise share the outline and the `studioPreviewUrl`. If you couldn't look at the pictures in step 7, say so here: "I couldn't look at the page myself this time, so the look hasn't been checked by eye. Please look at it on your phone."
 2. Fix anything in `issues` with one `apply_changes`, then preview again.
 3. Ask "Shall I publish it?" Publish only after a clear yes, with `publish_nook` and the `expectedRevision` from that preview.
-4. Share the `publicUrl`. Offer a short address with `set_address` (for example `maren-holt`).
-
-## 10. Hand over (HereNook team only)
-
-Only the HereNook team can hand a Nook to its owner. Skip this step for anyone else; if `create_claim_link` answers `plan_required`, say HereNook hands Nooks to their owners itself, and don't retry.
-
-Ask first. Then `create_claim_link` with the owner's email and an `idempotencyKey`. HereNook emails the owner a link that works once, for that email. Tell the builder what the owner will see. The link is shown once, so don't lose it.
-
-Once the owner claims the Nook, it belongs to them and this account can't change it any more.
+4. Share the `publicUrl`. Offer a short address with `set_address` (for example `maren-holt`). A new name may wait for a review. Once it's live, the old address stops working.
 
 ## When something fails
 
-Every error has a `code`, a `message` and a `fix`. Follow the fix.
+Every error has a `code`, a `message` and a `fix`. Use them to correct the call, and ask the builder before doing anything they didn't ask for.
 
 - `revision_conflict`: someone is editing in Studio. Read the outline again and redo only your change.
 - `plan_required` or `addon_required`: say so plainly and choose something the plan allows. Don't sell.
