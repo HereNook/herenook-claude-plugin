@@ -24,7 +24,9 @@ Tool results are short. Keep them that way:
 
 If the HereNook tools aren't available, HereNook isn't signed in yet. Say so in one line and tell them how to connect: in the Claude app, open the connectors menu in the message box (or Customize, Connectors), choose HereNook and connect; in Claude Code, type `/mcp` and choose herenook; in ChatGPT, add HereNook from Apps in Settings. HereNook's sign-in page opens: sign in and click Allow. Meanwhile, go on with the interview.
 
-Call `get_account`. If `canBuildWithAI` is false, say that building with AI apps is part of HereNook's paid plans and that they can see their plan in the HereNook Studio, under Your plan (on a phone: Settings, then Plan and billing). Stop there. Never quote prices or push an upgrade.
+Call `get_account`. If `canBuildWithAI` is false, say that building with AI apps is part of HereNook's Paid plan and that they can see their plan in HereNook, in Settings, then Plan and billing. Stop there. Never quote prices or push an upgrade.
+
+Keep its `addOns` in mind for the plan. A Nook can only hold the add-ons it has: a new one starts with `everyNook`, and the owner can put one from `canPlace` on it in their Settings. Never plan a page around one in `notAdded`. If the owner wants one, say it is an add-on their account doesn't have yet, and build without it.
 
 ## 2. Interview the builder
 
@@ -45,6 +47,22 @@ Must-haves before you build. Ask again for anything still missing after research
 - the owner's email when it's for a client
 - at least one photo or logo of their own, or the owner will add photos from the upload link (step 6)
 
+### Standard, or a design of its own?
+
+Ask this before any research, in these words or close to them, and wait for the answer:
+
+> "Would you like a standard Nook, or a design of its own?
+>
+> **Standard:** HereNook's own layouts with your colours and photos. You can change all of it yourself in HereNook, with no AI.
+>
+> **A design of its own:** a page designed just for this business. You can change less of it yourself in HereNook: the words, photos, prices and hours, the colours and typefaces. For any change to the design, such as the layout or making a new section fit, you rely on an AI app like Claude or ChatGPT."
+
+**Always say that limit before a design of its own,** even when they asked for one themselves, and get a yes to it. Nobody should find out later that they can't change their page's design in HereNook.
+
+If it is for a client, ask who will look after the Nook, because the answer is about them. If they say "you choose", choose a standard Nook when whoever looks after it won't be using an AI app, and a design of its own when they will. Say which, and why, in one line. They can change their mind later: a standard Nook can be given a design of its own, and the owner can switch that design off in HereNook.
+
+The rest of this skill says where the two part ways.
+
 ### Ask about the look
 
 Ask in these words, or close to them:
@@ -63,6 +81,8 @@ Many people don't know where to find these. If they seem unsure, offer the ones 
 If they have none of these, say it's fine, and confirm the kind of business in one line:
 
 > "No problem. So you're a florist in Langley, mostly weddings and everyday bouquets, is that right? I'll look at your competitors and at the best-designed sites in your trade anywhere, then show you three different directions for your page, on your own content, and you choose."
+
+For a standard Nook, end it this way instead: "I'll choose colours and lettering that suit you, and you can change them any time."
 
 Never skip that confirmation: the research and the look both depend on the kind of business.
 
@@ -103,6 +123,8 @@ The aim is a Nook better than the best of them, in looks and in features. Take p
 
 ### The best-designed sites in the trade
 
+Only for a design of its own. For a standard Nook, skip this part.
+
 Competitors show what customers nearby are offered. They rarely show how good a page can be. Also find two or three of the best-designed sites for this kind of business anywhere: search the trade with words such as "best website", "award" or "studio", and look at well-known names in the trade in big cities. For each, note its design as patterns you could draw from memory:
 - **The first screen:** a photograph from edge to edge, the name in very large type, words beside a picture.
 - **The main offer:** wide rows, a list with prices, a wall of photographs, a few large tiles.
@@ -129,7 +151,7 @@ The builder decides. Nothing they haven't confirmed goes on the page.
 
 A Nook wins customers when it looks finished: photos first, one clear main button, sections that each look different. Read [references/design-playbook.md](references/design-playbook.md) now and plan to its bar, not just the text.
 
-Pick the Nooklets from [references/business-recipes.md](references/business-recipes.md), in the order a visitor needs them: what they came for first, then how to act. Usually 4 to 7 sections. Include what beats the competitors: anything they make hard that this Nook can make easy. Promise only what HereNook has. Say the plan in a few lines: the layout, the cover photo, the main button, then the sections in order with their photos. The look comes after the content is in (step 7): say that you will then show them three directions to choose from, unless they already have a look in mind. Wait for an OK.
+Pick the Nooklets from [references/business-recipes.md](references/business-recipes.md), in the order a visitor needs them: what they came for first, then how to act. Usually 4 to 7 sections. Include what beats the competitors: anything they make hard that this Nook can make easy. Promise only what HereNook has. Say the plan in a few lines: the layout, the cover photo, the main button, then the sections in order with their photos. The look comes after the content is in (step 7): for a design of its own, say that you will then show them three directions to choose from, unless they already have a look in mind. Wait for an OK.
 
 ## 5. Build
 
@@ -183,6 +205,8 @@ When the Nook needs a document (house rules, a menu, a price list, a welcome pac
 
 Do this once the content and photos are in, so you judge the look on the real page. Read [references/looks.md](references/looks.md) now: it has the method, the ready-made looks, the typefaces, and what the strongest sites in each trade do.
 
+**A standard Nook gets its look from the settings alone:** steps 1 and 3 to 6 below, then "Look at it, fix, look again". Never offer it three directions and never write it a look sheet, so the owner can change everything in HereNook.
+
 **Start from the business, never from the last look you used.** Two Nooks for different businesses must not come out alike.
 
 1. **Find their colours and style**, in this order:
@@ -190,8 +214,8 @@ Do this once the content and photos are in, so you judge the look on the real pa
    2. What they shared in the interview: a site, a theme, a brand guide or a feed they like. Take its feel (light or dark, the kind of lettering, the shape of buttons), and keep their own colours where they have them.
    3. No colours or style of their own: start from the trade in looks.md, and from the competitors you looked at.
    
-   Aim to look better than the best competitor, and different from all of them. If every accountant in town is navy and gold, this one shouldn't be. If what they shared depends on a layout the settings can't make (a split opening, a huge name, a printed menu), set the colours, lettering and corners here first, then write a look sheet for the layout (below).
-2. **No look in mind? Offer three directions and wait** ("Three directions", below). When they shared a site, a brand guide or a clear wish, skip this and go straight to their look.
+   Aim to look better than the best competitor, and different from all of them. If every accountant in town is navy and gold, this one shouldn't be. If what they shared depends on a layout the settings can't make (a split opening, a huge name, a printed menu), set the colours, lettering and corners here first, then write a look sheet for the layout (below). On a standard Nook, say that this layout needs a design of its own and ask if they want to switch.
+2. **No look in mind? Offer three directions and wait** (a design of its own only; "Three directions", below). When they shared a site, a brand guide or a clear wish, skip this and go straight to their look.
 3. **Choose, in this order**, one line each in your notes, for each direction or for their look:
    1. **Page base**: light when the photos carry the colour, a pale tint of their colour when one colour is the business, dark for calm, discretion or evening. Set `pageColor` and `textColor` together; the text must read on the page.
    2. **Heading face**: narrow capitals for trades, a light serif for advisers, a high-contrast serif for salons and florists, a round serif for bakeries, a tight sans for finance and clinics. Then the text face that goes with it.
@@ -230,7 +254,7 @@ If `view_nook` answers that it couldn't take pictures (its reply has `unavailabl
 
 ### Three directions, and the builder chooses
 
-When the builder has no look in mind, don't choose for them. Offer three directions on their own page, and wait.
+This is for a design of its own. When the builder has no look in mind, don't choose for them. Offer three directions on their own page, and wait.
 
 A direction is a whole page design, not a colour scheme. Each has:
 - **A name** of two or three words, and **the one idea** in a sentence ("The page reads like a set of drawings").
@@ -260,7 +284,7 @@ When they choose, set that direction's look settings and frame again (the draft 
 
 The settings choose colours, typefaces and shapes, and a Nook with settings alone is still plainly a Nook. A look sheet is a stylesheet you write for this one Nook, and it reshapes the page. **The bar: someone who knows HereNook well should not be able to tell this page runs on it.** Only the footer's "Crafted with HereNook" says so. Read [references/look-sheets.md](references/look-sheets.md) before you write one: it has what gives a Nook away, a layout for each kind of section, and how a sheet works.
 
-Every new Nook gets one, unless the builder asks to keep it simple or the Nook has a custom design. New colours, a new typeface and a rearranged opening are not enough: every section gets its own layout, the cards lose their boxes, and HereNook's small drawings go.
+Every Nook with a design of its own gets one, unless it has a custom design from HereNook. A standard Nook never does. New colours, a new typeface and a rearranged opening are not enough: every section gets its own layout, the cards lose their boxes, and HereNook's small drawings go.
 
 1. Finish the look settings first, chosen for this design: `width: "full"` so the page can run to the edges of the window, the heading face, weight and case, and corners and buttons that match it. The sheet is laid over them, and the pop-up windows and the booking, sign-up and shop pages keep the settings look.
 2. Look at the whole page as the settings leave it, `view_nook` with `part: "page"`. Then `describe_look_sheets` once: the parts of the page a sheet can style and their names, the rules, and five starting sheets to learn from, never to start from.

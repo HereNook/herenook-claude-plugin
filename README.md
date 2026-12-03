@@ -12,7 +12,7 @@ Full documentation: [herenook.com/ai](https://herenook.com/ai)
 - **Three skills:** `set-up-a-nook` (interview, research, plan, build, preview, publish), `change-a-nook` (everyday changes such as hours, prices, a holiday notice) and `check-a-nook` (compare a live Nook with the business's current web presence and list what's out of date).
 - **Four commands:** `/herenook:new`, `/herenook:change`, `/herenook:check` and `/herenook:handover`. Handing a Nook to its owner is for the HereNook team only; for anyone else, HereNook says so and nothing is sent.
 
-Building with Claude is part of HereNook's paid plans. Free accounts can connect but can't build.
+Building with Claude is part of HereNook's Paid plan. A Free account can't connect. A new account starts with a free month of Paid.
 
 ## Install
 
