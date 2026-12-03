@@ -1,7 +1,7 @@
 {
   "name": "herenook",
   "displayName": "HereNook",
-  "version": "1.18.0",
+  "version": "1.18.1",
   "description": "Set up and look after HereNook Nooks from a chat: Claude interviews you, researches the business, checks what it found with you, then builds, previews and publishes the Nook. No browser needed.",
   "author": {
     "name": "HereNook",

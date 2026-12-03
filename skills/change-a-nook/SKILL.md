@@ -7,7 +7,7 @@ description: Make a change to an existing HereNook Nook with the HereNook tools,
 
 When HereNook refuses something, follow its reason and fix as in set-up-a-nook, "When HereNook says no".
 
-Everyday changes should take a handful of short calls. No full-page reads, and never a browser, Chrome or computer control: everything goes through the HereNook tools.
+Everyday changes should take a handful of short calls. The HereNook tools cover all of it, with no full-page reads.
 
 1. **Find the Nook.** `list_nooks` and match the name. If two could match, ask which.
 2. **Read only what you'll change.** `get_nook` for the outline (sections and Nooklets with their IDs). Then, if you need the current details, `get_nook` again with `nookletIds` for just those Nooklets. Never `include: "full"`.
