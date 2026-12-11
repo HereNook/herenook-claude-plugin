@@ -65,7 +65,16 @@ Labels (`labelFace`): `text` is automatic; `ibm-plex-mono` gives job tickets and
 ### Watch for
 
 - **A dark page and `soft` sections.** A `soft` section takes the palette's near-white with the page's own text colour, so on a dark page its words disappear. On a dark page, set sections to `inherit`, one `contrast` band, or a section `color` a step lighter than the page.
-- **A section's own `color`** keeps the page's text colour. Pick one the page text reads on.
+- **A section's own `color`** keeps the page's text colour unless you give the section a `textColor`. Pick one the words read on.
+
+### One section or one card in its own colour
+
+The look colours the whole page. These give one place its own colour, in `apply_changes`. Use one or two on a page, where they help a visitor act; a page where every section has its own colours looks like a template.
+- **A section's words:** `sections[].textColor`, for example a yellow heading over a dark reviews section. `""` gives back the page's text colour.
+- **A section's buttons:** `sections[].buttonColor` in place of the action colour, for example dark buttons in a pale price list on a dark page. HereNook makes the words on the buttons read.
+- **A photo behind a whole section:** `sections[].imageId` with `photoStyle: "background"`. A dark wash keeps the words readable. Good for the first section and the contact section; `"banner"` gives back the photo under the heading.
+- **One card's own colour:** `cardColor` in a Nooklet's `content`, for example the chat card in the action colour so it is the first thing a visitor sees. `null` gives back the look's `cardColor`. `get_nook` shows each card's `cardColor`.
+- **A photo behind a Services, Menu, Hours, Contact or Documents card:** `imageAssetId` and `imageAlt` on the Nooklet itself.
 - **An arch-shaped cover** (`coverShape: "arch"`, some starters have one) cuts off the corner of the cover's caption on a wide screen. If the desktop picture shows that, set `coverShape` to `soft` or `square`.
 - **A custom design** (the Nook's outline shows one) shows the look only when the layout is Compact. Don't change the layout to get a look without asking.
 - **The palette** still sets `soft` sections and the automatic colours. Leave it as it is unless a `soft` section clashes with the look; then pick the palette closest to the page.

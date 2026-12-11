@@ -53,7 +53,7 @@ Ask this before any research, in these words or close to them, and wait for the 
 >
 > **Standard:** HereNook's own layouts with your colours and photos. You can change all of it yourself in HereNook, with no AI.
 >
-> **A design of its own:** a page designed just for this business. You can change less of it yourself in HereNook: the words, photos, prices and hours, the colours and typefaces. For any change to the design, such as the layout or making a new section fit, you rely on an AI app like Claude or ChatGPT."
+> **A design of its own:** a page designed just for this business. You can change everything your Nook says, but not how it looks. For changes to the design, use an AI app like Claude or ChatGPT, or ask the HereNook team."
 
 **Always say that limit before a design of its own,** even when they asked for one themselves, and get a yes to it. Nobody should find out later that they can't change their page's design in HereNook.
 
@@ -180,6 +180,8 @@ Every refusal, from a tool or from the upload card, comes with the reason and a 
 
 ## Files (PDF, Word or a photo)
 
+**Every document goes on a Nook as a PDF.** Never put a guide, menu or policy on as typed text (a TXT document visitors download as a .txt file): HereNook refuses new ones. If all you have is words, make the PDF with `make_document`.
+
 When the Nook needs a document (house rules, a menu, a price list, a welcome pack, a brochure), ask first, in one message:
 
 > "Do you have it as a PDF? If so, I'll open an upload card for you to drop it into. If not, tell me what it should say, or send me something to work from (an old guide, a photo of a printed menu, a Word file), and I'll make it and put it on the Nook."
@@ -197,7 +199,7 @@ When the Nook needs a document (house rules, a menu, a price list, a welcome pac
 2. `make_document`: a title, a short subtitle, then blocks in order. `facts` for the 2 to 4 key facts in a row of boxes (check-in, check-out, quiet hours, guests), `heading`, `paragraph`, `list`, `note` for one rule that must stand out, `photo` with an imageId from the library. HereNook makes the PDF in the Nook's colours and type as they are at that moment, and stores it; the answer gives a `fileId`. If the Nook is getting its own look, set the look settings (step 7) before you make a document, or make it again afterwards. A PDF made anywhere else would still have to be uploaded.
 3. Tell them in one line that it's made in the Nook's look, with their words; if a reference had a design they want kept exactly, they can still send that file with the card.
 
-**Then** add it in `apply_changes` to a `documents` Nooklet: `items: [{ "name": "House rules guide", "format": "PDF", "file": "<fileId>" }]`, replacing a written (TXT) version unless they want both. Then preview.
+**Then** add it in `apply_changes` to a `documents` Nooklet: `items: [{ "name": "House rules guide", "format": "PDF", "file": "<fileId>" }]`. If the Nooklet still has an old written (TXT) version, replace it with the PDF. Then preview.
 
 ## 7. Give it its own look
 
@@ -305,6 +307,7 @@ Every Nook with a design of its own gets one, unless it has a custom design from
 2. Fix anything in `issues` with one `apply_changes`, then preview again.
 3. Ask "Shall I publish it?" Publish only after a clear yes, with `publish_nook` and the `expectedRevision` from that preview.
 4. Share the `publicUrl`. Offer a short address with `set_address` (for example `maren-holt`). A new name may wait for a review. Once it's live, the old address stops working.
+5. A live Nook shows on Google unless it's switched off. If the builder wants it kept off for now, `set_search_visibility` with `visible: false`; `true` puts it back. A Sample Nook (sample reviews and feeds, `sampleNook` in `get_nook`) is never listed, whatever the switch says.
 
 ## When something fails
 

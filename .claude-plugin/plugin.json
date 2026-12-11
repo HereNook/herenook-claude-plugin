@@ -1,7 +1,7 @@
 {
   "name": "herenook",
   "displayName": "HereNook",
-  "version": "1.18.4",
+  "version": "1.20.1",
   "description": "Set up and look after HereNook Nooks from a chat: Claude interviews you, researches the business, checks what it found with you, then builds, previews and publishes the Nook. It can also publish articles, change booking hours and web addresses, take a Nook offline and delete parts of a draft.",
   "author": {
     "name": "HereNook",

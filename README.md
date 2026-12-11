@@ -18,7 +18,7 @@ You choose at sign-in whether Claude may read your Nooks, change drafts, and pub
 
 - **Publish:** put a Nook or an article live on the web, update a live one, and set or change a Nook's web address. Once the new address is live, the old one stops working, and a name can move from another of your Nooks. Customers who follow the business may get a notification about a new post.
 - **Delete, replace and take down:** take a live Nook off the web, delete Nooklets or sections from a draft, and replace its text, prices, lists and links. No tool deletes a Nook, an article, a photo or your account.
-- **Change something live at once, without publishing:** booking hours, and switching a Nook's own design on or off or removing it.
+- **Change something live at once, without publishing:** booking hours, switching a Nook's own design on or off or removing it, and whether a live Nook shows on Google.
 - **Send, and change access:** email an owner a link that hands a Nook over to them. Only HereNook's own team has this tool.
 - **Pay:** nothing. No tool can spend, charge or move money. The tools can edit the prices and payment instructions a page shows, such as the e-transfer address on a sign-up.
 
