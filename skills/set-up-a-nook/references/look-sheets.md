@@ -59,52 +59,52 @@ The sheet is laid over the look settings and depends on them.
 ## How a sheet works
 
 - The page is cut into **regions**: the backdrop behind the page, the top line, the cover (the opening), each section, and the Next card. Your rules apply inside each region and nothing you write can leave one. A region can only grow or shrink in height, so two sections can never overlap.
-- In every rule, `:scope` is the region's own element. `:scope.hn-page-identity` is the opening itself, `:scope .hn-id-cover` its photo frame, `:scope.hn-page-section` a section.
-- **Pick out one section by what it holds:** `:scope.hn-page-section:has(.hn-booking-card)` is the section with the Booking card, and `:scope:has(.hn-list-facts) h2` is the heading of the section with the facts. Sections have no other names.
+- In every rule, `:scope` is the region's own element. `:scope:is(.hn-page-identity)` is the opening itself, `:scope .hn-id-cover` its photo frame, `:scope:is(.hn-page-section)` a section.
+- **Pick out one section by what it holds:** `:scope:is(.hn-page-section):has(.hn-booking-card)` is the section with the Booking card, and `:scope:has(.hn-list-facts) h2` is the heading of the section with the facts. Sections have no other names.
 - Your rules beat HereNook's own styles and the look settings without a fight. One exception: a colour the owner set on a section or card needs `!important`.
 - **To take a card's box away:** background, border, shadow, corner and padding, each with `!important`. Then lay the section out yourself: `:scope .hn-page-grid { display: block }` and your own grid on the section or the card.
 - **Large headings:** add `overflow-wrap: normal`, or a long name can break in the middle of a word.
-- **Sizes follow the page, not the window.** Use `cqw` and `@container hn-page (min-width: …)`. Never `vw`, `vh` or a width `@media` query: the Studio shows a phone page inside a wide window.
-- **With the look's `width` set to `full`, the page is as wide as the window.** HereNook gives each part side room so its words keep to a column: `var(--hn-side)`. A section carries it as `padding-inline`, so its background already reaches the edges; `:scope.hn-page-section { padding-inline: 0 }` takes its content there too. Use the same variable for anything you set yourself, so the opening lines up with the sections under it. There, `cqw` follows the window; for a size that should follow the column use `calc(9 * var(--hn-look-cq))`.
+- **Sizes follow the page, not the window**. Use `cqw` and `@container hn-page (min-width: …)`. Never `vw`, `vh` or a width `@media` query: the Studio shows a phone page inside a wide window.
+- **With the look's `width` set to `full`, the page is as wide as the window**. HereNook gives each part side room so its words keep to a column: `var(--hn-side)`. A section carries it as `padding-inline`, so its background already reaches the edges; `:scope:is(.hn-page-section) { padding-inline: 0 }` takes its content there too. Use the same variable for anything you set yourself, so the opening lines up with the sections under it. There, `cqw` follows the window; for a size that should follow the column use `calc(9 * var(--hn-look-cq))`.
 - Read the look's own values where they fit: `var(--hn-paper)`, `var(--hn-ink)`, `var(--hn-accent)`, `var(--hn-display)`.
 
 A sheet's first moves, from a builder's page: a quiet header, the opening as one photograph with the name on it, every card's box taken away, and the booking section as the one band of colour.
 
 ```css
-:scope.hn-page-topline { display: flex; align-items: center; gap: 36px; padding: 26px var(--hn-side, 40px); border: 0; background: var(--hn-paper); box-shadow: none; }
+:scope:is(.hn-page-topline) { display: flex; align-items: center; gap: 36px; padding: 26px var(--hn-side, 40px); border: 0; background: var(--hn-paper); box-shadow: none; }
 :scope .hn-page-wordmark { margin-right: auto; font: 400 21px/1 Newsreader, Georgia, serif; text-transform: none; }
 :scope .hn-page-header-note { display: none; }
 :scope .hn-id-brand { order: 4; width: 26px; height: 26px; opacity: .5; }
 
-:scope.hn-page-identity { position: relative; display: flex; align-items: flex-end; min-height: min(54cqw, 820px); padding: 0; margin: 0; background: #15171a; }
+:scope:is(.hn-page-identity) { position: relative; display: flex; align-items: flex-end; min-height: min(54cqw, 820px); padding: 0; margin: 0; background: #15171a; }
 :scope .hn-id-cover { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; aspect-ratio: auto; margin: 0; border: 0; border-radius: 0; }
 :scope .hn-id-cover img { width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
 :scope .hn-id-cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #15171a00 30%, #15171af2); }
 :scope .hn-id-body { position: relative; z-index: 1; display: block; width: 100%; padding: 0 var(--hn-side, 40px) 72px; text-align: left; color: #fff; }
 :scope .hn-id-portrait { display: none; }
-:scope.hn-page-identity h1 { color: #fff; font-size: clamp(52px, 9.4cqw, 152px); line-height: .9; text-align: left; overflow-wrap: normal; }
+:scope:is(.hn-page-identity) h1 { color: #fff; font-size: clamp(52px, 9.4cqw, 152px); line-height: .9; text-align: left; overflow-wrap: normal; }
 
-:scope.hn-page-section { padding-block: clamp(72px, 9cqw, 152px); margin: 0; border: 0; border-radius: 0 !important; }
+:scope:is(.hn-page-section) { padding-block: clamp(72px, 9cqw, 152px); margin: 0; border: 0; border-radius: 0 !important; }
 :scope .hn-page-number { display: none; }
 :scope .hn-page-grid { display: block; }
 :scope .hn-page-card { background: none !important; border: 0 !important; box-shadow: none !important; border-radius: 0 !important; padding: 0 !important; }
 
-:scope.hn-page-section:has(.hn-booking-card) { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 56px; align-items: end; background: var(--hn-accent) !important; color: #fff; }
+:scope:is(.hn-page-section):has(.hn-booking-card) { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 56px; align-items: end; background: var(--hn-accent) !important; color: #fff; }
 :scope:has(.hn-booking-card) .hn-page-section-heading h2 { color: #fff; font-size: clamp(48px, 7.4cqw, 128px); line-height: .9; overflow-wrap: normal; }
 :scope .hn-booking-card .hn-page-text-action { background: #fff; color: #15171a; border: 0; border-radius: 0; padding: 20px 34px; }
 
 @container hn-page (max-width: 759px) {
-  :scope.hn-page-identity { min-height: 132cqw; }
+  :scope:is(.hn-page-identity) { min-height: 132cqw; }
   :scope .hn-id-body { padding: 72px var(--hn-side, 20px) 40px; }
-  :scope.hn-page-section { padding-block: 64px; }
-  :scope.hn-page-section:has(.hn-booking-card) { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  :scope:is(.hn-page-section) { padding-block: 64px; }
+  :scope:is(.hn-page-section):has(.hn-booking-card) { grid-template-columns: minmax(0, 1fr); gap: 32px; }
 }
 ```
 
 ## What it cannot do
 
-- **Bring in outside files.** A sheet never fetches a picture, a typeface or another stylesheet; HereNook refuses a sheet that tries. Pictures belong on the page as the owner's photos (the cover, a section's photo, a Gallery, a List's pictures), not in the sheet. Typefaces are the ones in looks.md, by name, or the generic families.
-- **Pin anything to the window.** `position: fixed` is refused. `sticky`, `absolute` and `relative` work inside a region.
+- **Bring in outside files.** A sheet can't bring in a picture, a typeface or another stylesheet from elsewhere; HereNook refuses a sheet that tries. Pictures belong on the page as the owner's photos (the cover, a section's photo, a Gallery, a List's pictures), not in the sheet. Typefaces are the ones in looks.md, by name, or the generic families.
+- **Pin anything to the window**. `position: fixed` is refused. `sticky`, `absolute` and `relative` work inside a region.
 - **Reach HereNook's own parts.** The footer with "Crafted with HereNook", the labels that mark sample content ("Example image", "Fictional example", the Sample Nook note), every pop-up window and the pages bar keep the look settings, and so does anything else `describe_look_sheets` lists as HereNook's.
 - **Grow past its limits:** 32 KB, 400 rules. A full redesign is usually 100 to 200 rules.
 
