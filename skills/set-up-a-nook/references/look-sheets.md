@@ -103,7 +103,7 @@ A sheet's first moves, from a builder's page: a quiet header, the opening as one
 
 ## What it cannot do
 
-- **Load anything.** No `url()`, no `@import`, no `@font-face`. Pictures belong on the page as the owner's photos (the cover, a section's photo, a Gallery, a List's pictures), not in the sheet. Typefaces are the ones in looks.md, by name, or the generic families.
+- **Bring in outside files.** A sheet never fetches a picture, a typeface or another stylesheet; HereNook refuses a sheet that tries. Pictures belong on the page as the owner's photos (the cover, a section's photo, a Gallery, a List's pictures), not in the sheet. Typefaces are the ones in looks.md, by name, or the generic families.
 - **Pin anything to the window.** `position: fixed` is refused. `sticky`, `absolute` and `relative` work inside a region.
 - **Reach HereNook's own parts.** The footer with "Crafted with HereNook", the labels that mark sample content ("Example image", "Fictional example", the Sample Nook note), every pop-up window and the pages bar keep the look settings, and so does anything else `describe_look_sheets` lists as HereNook's.
 - **Grow past its limits:** 32 KB, 400 rules. A full redesign is usually 100 to 200 rules.

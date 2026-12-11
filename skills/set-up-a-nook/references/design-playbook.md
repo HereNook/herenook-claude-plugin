@@ -41,7 +41,7 @@ The outline tells you what is on the page, not how it looks. `view_nook` gives y
 
 1. **The business's own photos.** `find_page_photos` on their own website, booking page or menu page, then `import_images` the ones you choose. Plus anything the owner uploads.
 2. **The owner's phone**, through `request_photo_upload`, when you have too few.
-3. **Free stock photos for atmosphere only**: the town, the season, the ingredients, the kind of work. Use `search_stock_photos` when Pixabay is connected. Otherwise search the web for free-licence photos on Pexels or Unsplash, and import the direct image link (`images.pexels.com/…` or `images.unsplash.com/…`). Never present stock as their place, their team, their products or their customers.
+3. **Free stock photos for atmosphere only**: the town, the season, the ingredients, the kind of work. Use `search_stock_photos` when Pixabay is connected. Otherwise find free-licence photos on Pexels or Unsplash, and import the picture itself (its direct image link), not the page it sits on. Never present stock as their place, their team, their products or their customers.
 
 Always `view_images` before you place anything. Choose by what the photo shows: wide and bright for the cover, details and people at work for the Gallery, a calm wide shot behind a section. Never photos of children. Never photos from a Google listing.
 

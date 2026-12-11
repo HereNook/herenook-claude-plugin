@@ -57,7 +57,6 @@ In the HereNook Studio, open **Settings**, then **AI apps**, and turn off the ap
 
 | File | For |
 |---|---|
-| `.claude-plugin/plugin.json`, `.mcp.json` | The plugin's details and its one connection |
 | `skills/` | The skills |
 | `commands/` | Claude Code slash commands |
 | `skills/set-up-a-nook/references/nooklets.md` | The Nooklets and their fields, made from HereNook's own list |

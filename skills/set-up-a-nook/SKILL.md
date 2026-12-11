@@ -180,7 +180,7 @@ Every refusal, from a tool or from the upload card, comes with the reason and a 
 
 ## Files (PDF, Word or a photo)
 
-**Every document goes on a Nook as a PDF.** Never put a guide, menu or policy on as typed text (a TXT document visitors download as a .txt file): HereNook refuses new ones. If all you have is words, make the PDF with `make_document`.
+**Every document goes on a Nook as a PDF.** Never put a guide, menu or policy on as typed text (a TXT document that opens as a bare text file): HereNook refuses new ones. If all you have is words, make the PDF with `make_document`.
 
 When the Nook needs a document (house rules, a menu, a price list, a welcome pack, a brochure), ask first, in one message:
 
